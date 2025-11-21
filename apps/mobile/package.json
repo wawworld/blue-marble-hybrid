@@ -1,0 +1,11 @@
+{
+  "name": "blue-marble-mobile",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "echo 'Start Expo here'",
+    "build": "echo 'Build Expo here'"
+  },
+  "dependencies": {
+    "@blue-marble/core-logic": "*"
+  }
+}

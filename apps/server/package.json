@@ -1,0 +1,15 @@
+{
+  "name": "blue-marble-server",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "ts-node src/main.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@blue-marble/core-logic": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "ts-node": "^10.0.0"
+  }
+}
